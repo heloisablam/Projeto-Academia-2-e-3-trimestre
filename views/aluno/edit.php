@@ -5,9 +5,6 @@
     $aluno = $dao->find($_GET['id']);
 
 ?>
-
-
-
 <!doctype html>
 <html lang="en" data-bs-theme="auto">
   <head>
